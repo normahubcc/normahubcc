@@ -1,141 +1,91 @@
+<p align="right"><strong>English</strong> · <a href="./README.ru.md">Русский</a></p>
+
 <div align="center">
-  <a href="https://normahub.cc">
+  <a href="https://github.com/normahubcc/mcpsheriff">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/hero-dark.png" />
-      <img src="./docs/assets/hero-light.png" alt="Norma — Единый AI API и инструменты для разработчиков" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/hero-en-dark.png" />
+      <img src="./docs/assets/hero-en-light.png" alt="Norma Open Source — AI Agent Security & MCP Tooling" width="100%" />
     </picture>
   </a>
 </div>
 
 <p align="center">
-  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-7B48E8?style=flat-square" alt="Сайт Norma" /></a>
-  <a href="https://normahub.cc/docs"><img src="https://img.shields.io/badge/API-Документация-52525B?style=flat-square" alt="Документация API" /></a>
-  <a href="https://normahub.cc/models"><img src="https://img.shields.io/badge/Модели-30%2B_LLM-18181B?style=flat-square" alt="Каталог моделей" /></a>
-  <a href="https://github.com/marketplace/actions/normahub-ai-code-review"><img src="https://img.shields.io/badge/Marketplace-Code_Review-27272A?style=flat-square&logo=github" alt="GitHub Marketplace" /></a>
+  <a href="https://pypi.org/project/mcpsheriff/"><img src="https://img.shields.io/pypi/v/mcpsheriff?style=flat-square&logo=pypi&logoColor=white&color=3B82F6" alt="mcpsheriff on PyPI" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.normahubcc/mcpsheriff"><img src="https://img.shields.io/badge/MCP_Registry-io.github.normahubcc%2Fmcpsheriff-10B981?style=flat-square" alt="Official MCP Registry" /></a>
+  <a href="https://normahubcc.github.io/mcpsheriff/"><img src="https://img.shields.io/badge/Live_Audit_Hub-117_Servers-0F172A?style=flat-square" alt="Live 117-Server Audit Hub" /></a>
+  <a href="https://github.com/normahubcc/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/License-MIT-64748B?style=flat-square" alt="MIT Open Source" /></a>
 </p>
 
-## Флагманские инструменты
+## Flagship Open-Source Tools
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/normahubcc/install_scripts">
+      <a href="https://github.com/normahubcc/mcpsheriff">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-install-dark.png" />
-          <img src="./docs/assets/card-install-light.png" alt="install_scripts — Настройка 7 AI-редакторов и диагностика" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-sheriff-en-dark.png" />
+          <img src="./docs/assets/card-sheriff-en-light.png" alt="mcpsheriff — Zero-LLM security auditor for MCP servers, IDE configs, skills, hooks & OAuth 2.1" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/normahubcc/normahub-vscode-extension">
+      <a href="https://github.com/normahubcc/mcp-server-normahub">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-vscode-dark.png" />
-          <img src="./docs/assets/card-vscode-light.png" alt="normahub-vscode-extension — Нативный BYOK-провайдер для VS Code и Cursor" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-mcp-en-dark.png" />
+          <img src="./docs/assets/card-mcp-en-light.png" alt="mcp-server-normahub — Official MCP 2025-11 Server" width="100%" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/normahubcc/mcp-server-normahub">
+      <a href="https://github.com/normahubcc/normahub-vscode-extension">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-mcp-dark.png" />
-          <img src="./docs/assets/card-mcp-light.png" alt="mcp-server-normahub — Официальный MCP-сервер 2025-11" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-vscode-en-dark.png" />
+          <img src="./docs/assets/card-vscode-en-light.png" alt="normahub-vscode-extension — Native VS Code & Cursor Language Model Provider (BYOK)" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/normahubcc/mcpsheriff">
+      <a href="https://github.com/normahubcc/install_scripts">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-sheriff-dark.png" />
-          <img src="./docs/assets/card-sheriff-light.png" alt="mcpsheriff — Zero-LLM аудит безопасности и дрейфа MCP-серверов" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-install-en-dark.png" />
+          <img src="./docs/assets/card-install-en-light.png" alt="install_scripts — Zero-dependency installers & 0600 permission doctor for 7 AI CLIs" width="100%" />
         </picture>
       </a>
     </td>
   </tr>
 </table>
 
-## Дополнительные публичные репозитории
+## Quick Start — Offline MCP & Skills Audit (`mcpsheriff`)
 
-| Репозиторий | Назначение | Статус |
-| --- | --- | --- |
-| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент для 1С:Предприятие 8 (`BSL`) в VS Code и Cursor (`normahub.1c-bsl-ai-copilot`) | Pre-release |
-| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для автоматического AI-ревью Pull Request (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
-| [**`awesome-mcp-servers`**](https://github.com/normahubcc/awesome-mcp-servers) | Подборка и трекинг экосистемы MCP-серверов для разработчиков | Active |
-| [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | High-Load AI Gateway на FastAPI с SQLite RAG и семантическим кэшем | Archived |
+Audit local IDE MCP configs (`.mcp.json`, `claude_desktop_config.json`, `.cursor/mcp.json`), AI skills (`SKILL.md`, `.cursor/rules`), and lifecycle hooks (`.claude/settings.json`) in one offline command (`0` LLM calls, `0` code executed):
 
-## Архитектура подключения
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/architecture-dark.png" />
-    <img src="./docs/assets/architecture-light.png" alt="Архитектура подключения инструментов Norma" width="100%" />
-  </picture>
-</div>
-
-## Быстрый старт за 30 секунд
-
-Унифицированный установщик настраивает `Claude Code`, `Codex CLI`, `OpenCode`, `Continue`, `Roo Code`, `Cline` и `Cursor` с проверкой прав `0600` и без запуска без подтверждения:
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/normahubcc/install_scripts/master/install.sh -o install.sh
-sh install.sh --tool claude --dry-run
+```bash
+uvx mcpsheriff scan --compliance owasp-mcp
 ```
 
-> [!TIP]
-> Не храните ключ API в открытом виде в коде или репозитории. Выпустите ключ в [личном кабинете](https://normahub.cc/dashboard) и передавайте его через переменную среды `NORMAHUB_API_KEY`.
+- **Interactive 117-Server Conformance Hub & PDF Whitepaper:** [normahubcc.github.io/mcpsheriff](https://normahubcc.github.io/mcpsheriff/)
+- **Verified Packages:** `uvx mcpsheriff` · `brew install normahubcc/tap/mcpsheriff` · `ghcr.io/normahubcc/mcpsheriff:2.0.3` · Official MCP Registry (`io.github.normahubcc/mcpsheriff`)
 
-**Python (`openai` SDK, без VPN):**
+## Public Repositories
 
-```python
-import os
-from openai import OpenAI
-
-client = OpenAI(
-    base_url="https://api.normahub.cc/v1",
-    api_key=os.environ["NORMAHUB_API_KEY"],
-)
-
-response = client.chat.completions.create(
-    model="deepseek-v4.1-flash-1017",
-    messages=[{"role": "user", "content": "Привет!"}],
-)
-print(response.choices[0].message.content)
-```
-
-<details>
-<summary>TypeScript / Node.js и безопасный cURL</summary>
-
-```ts
-import OpenAI from "openai";
-
-const client = new OpenAI({
-  baseURL: "https://api.normahub.cc/v1",
-  apiKey: process.env.NORMAHUB_API_KEY,
-});
-
-const completion = await client.chat.completions.create({
-  model: "deepseek-v4.1-flash-1017",
-  messages: [{ role: "user", content: "Привет!" }],
-});
-console.log(completion.choices[0]?.message?.content);
-```
-
-```sh
-# Передача токена через stdin, чтобы ключ не попал в ps/argv
-printf 'header = "Authorization: Bearer %s"\n' "$NORMAHUB_API_KEY" | \
-  curl --config - https://api.normahub.cc/v1/models
-```
-
-</details>
+| Repository | Purpose | Status |
+| :--- | :--- | :--- |
+| [**`mcpsheriff`**](https://github.com/normahubcc/mcpsheriff) | Zero-LLM offline security auditor for MCP servers, AI skills, IDE configs, hooks & OAuth 2.1 RFC 9728 (`40` rules) | Production (`v2.0.3`) |
+| [**`mcp-server-normahub`**](https://github.com/normahubcc/mcp-server-normahub) | Reference MCP (`2025-11`) server over stdio and Streamable HTTP (`100/100 A+` in `mcpsheriff` CI) | Active (`npm` / `GHCR`) |
+| [**`normahub-vscode-extension`**](https://github.com/normahubcc/normahub-vscode-extension) | Native VS Code & Cursor Language Model Provider (BYOK) using OS `SecretStorage` | Active |
+| [**`install_scripts`**](https://github.com/normahubcc/install_scripts) | POSIX `sh` & PowerShell installers + read-only doctor (`0600` checks) for 7 AI coding CLIs | Active |
+| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | Automated PR code review GitHub Action (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
+| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | Deterministic ITS/SKD/CFE auditor & AI copilot for 1C:Enterprise 8 (`BSL`) in VS Code & Cursor | Pre-release |
+| [**`homebrew-tap`**](https://github.com/normahubcc/homebrew-tap) | Official Homebrew formulae backed by `SHA256SUMS` & SLSA release assets | Active |
+| [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | Reference FastAPI AI gateway template | Archived |
 
 ---
 
 <p align="center">
-  <a href="https://normahub.cc">normahub.cc</a> ·
-  <a href="https://normahub.cc/docs">Документация API</a> ·
-  <a href="https://normahub.cc/models">Каталог моделей</a> ·
-  <a href="https://github.com/normahubcc/.github/blob/main/SECURITY.md">Безопасность</a> ·
-  <a href="https://github.com/normahubcc/.github/blob/main/CONTRIBUTING.md">Участие</a> ·
-  <a href="mailto:manager@normahub.cc">Поддержка</a>
+  <a href="https://normahubcc.github.io/mcpsheriff/">Live MCP Audit Hub</a> ·
+  <a href="https://github.com/normahubcc/.github/blob/main/SECURITY.md">Security Policy</a> ·
+  <a href="https://github.com/normahubcc/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
+  <a href="./README.ru.md">Русская версия</a>
 </p>
