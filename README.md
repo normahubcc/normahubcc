@@ -2,13 +2,13 @@
   <a href="https://normahub.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/hero-dark.png" />
-      <img src="./docs/assets/hero-light.png" alt="NormaHub — Единый AI API и инструменты для разработчиков" width="100%" />
+      <img src="./docs/assets/hero-light.png" alt="Norma — Единый AI API и инструменты для разработчиков" width="100%" />
     </picture>
   </a>
 </div>
 
 <p align="center">
-  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-7B48E8?style=flat-square" alt="Сайт NormaHub" /></a>
+  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-7B48E8?style=flat-square" alt="Сайт Norma" /></a>
   <a href="https://normahub.cc/docs"><img src="https://img.shields.io/badge/API-Документация-52525B?style=flat-square" alt="Документация API" /></a>
   <a href="https://normahub.cc/models"><img src="https://img.shields.io/badge/Модели-30%2B_LLM-18181B?style=flat-square" alt="Каталог моделей" /></a>
   <a href="https://github.com/marketplace/actions/normahub-ai-code-review"><img src="https://img.shields.io/badge/Marketplace-Code_Review-27272A?style=flat-square&logo=github" alt="GitHub Marketplace" /></a>
@@ -69,7 +69,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/architecture-dark.png" />
-    <img src="./docs/assets/architecture-light.png" alt="Архитектура подключения инструментов NormaHub" width="100%" />
+    <img src="./docs/assets/architecture-light.png" alt="Архитектура подключения инструментов Norma" width="100%" />
   </picture>
 </div>
 
