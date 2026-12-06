@@ -1,69 +1,141 @@
-<p align="center">
+<div align="center">
   <a href="https://normahub.cc">
-    <img src="https://raw.githubusercontent.com/normahubcc/normahubcc/main/docs/images/logo.png" alt="NormaHub" width="130" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/hero-dark.png" />
+      <img src="./docs/assets/hero-light.png" alt="NormaHub — Единый AI API и инструменты для разработчиков" width="100%" />
+    </picture>
   </a>
-</p>
-
-<h1 align="center">NormaHub</h1>
+</div>
 
 <p align="center">
-  <b>Единый AI API в России: доступ к текстовым моделям, генерации изображений и видео без VPN.</b><br>
-  Один ключ для всех моделей, оплата картами РФ и через СБП, посекундный биллинг и единый баланс.
+  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-7B48E8?style=flat-square" alt="Сайт NormaHub" /></a>
+  <a href="https://normahub.cc/docs"><img src="https://img.shields.io/badge/API-Документация-52525B?style=flat-square" alt="Документация API" /></a>
+  <a href="https://normahub.cc/models"><img src="https://img.shields.io/badge/Модели-30%2B_LLM-18181B?style=flat-square" alt="Каталог моделей" /></a>
+  <a href="https://github.com/marketplace/actions/normahub-ai-code-review"><img src="https://img.shields.io/badge/Marketplace-Code_Review-27272A?style=flat-square&logo=github" alt="GitHub Marketplace" /></a>
 </p>
 
-<p align="center">
-  <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-6366f1?style=flat-square" alt="NormaHub" /></a>
-  <a href="https://api.normahub.cc/docs"><img src="https://img.shields.io/badge/API-Документация-4f46e5?style=flat-square" alt="Docs" /></a>
-  <a href="https://www.npmjs.com/package/@normahub/mcp-server"><img src="https://img.shields.io/npm/v/@normahub/mcp-server?style=flat-square&color=CB3837&logo=npm" alt="npm" /></a>
-  <a href="https://github.com/marketplace/actions/normahub-ai-code-review"><img src="https://img.shields.io/badge/Marketplace-Code_Review-purple?style=flat-square&logo=github" alt="Marketplace" /></a>
-</p>
+## Флагманские инструменты
 
----
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/normahubcc/install_scripts">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-install-dark.png" />
+          <img src="./docs/assets/card-install-light.png" alt="install_scripts — Настройка 7 AI-редакторов и диагностика" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/normahubcc/normahub-vscode-extension">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-vscode-dark.png" />
+          <img src="./docs/assets/card-vscode-light.png" alt="normahub-vscode-extension — Нативный BYOK-провайдер для VS Code и Cursor" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/normahubcc/mcp-server-normahub">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-mcp-dark.png" />
+          <img src="./docs/assets/card-mcp-light.png" alt="mcp-server-normahub — Официальный MCP-сервер 2025-11" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/normahubcc/mcpsheriff">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/card-sheriff-dark.png" />
+          <img src="./docs/assets/card-sheriff-light.png" alt="mcpsheriff — Zero-LLM аудит безопасности и дрейфа MCP-серверов" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-### Open Source экосистема
+## Дополнительные публичные репозитории
 
-| Проект | Описание | Быстрый запуск |
-|---|---|---|
-| [**`mcp-server-normahub`**](https://github.com/normahubcc/mcp-server-normahub) | Официальный MCP-сервер для Cursor, Claude Desktop и AI-агентов (Whisper, генерация видео, баланс) | `npx -y @normahub/mcp-server` |
-| [**`normahub-cli`**](https://github.com/normahubcc/normahub-cli) | Терминальный ассистент, бенчмарк задержек (TTFT/tok/s) и локальный шлюз с SQLite-кэшем | `normahub benchmark` |
-| [**`seedance-video-api-python`**](https://github.com/normahubcc/seedance-video-api-python) | Python SDK и CLI для видеогенерации SeeDance 2.5 / 2.0 и Grok Video (`generate`, `status`, `models`) | `pip install seedance-video-api` |
-| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для AI код-ревью в Pull Request с поддержкой `.normahub-review.yml` | `uses: normahubcc/code-review-action@v1` |
-| [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | High-Load AI Gateway на FastAPI с персистентным SQLite RAG, гибридным поиском и семантическим кэшем | `docker compose up` |
-| [**`multi-agent-starter`**](https://github.com/normahubcc/multi-agent-starter) | Автономная мульти-агентная система на LangGraph 0.2+ с изолированной песочницей pytest | `python -m agent.cli` |
-| [**`telegram-multimodal-studio`**](https://github.com/normahubcc/telegram-multimodal-studio) | Мультимодальная студия (Whisper транскрипция, SeeDance 2.5 видео и пресеты стилей) | `python -m bot.main` |
-| [**`nextjs-ai-starter`**](https://github.com/normahubcc/nextjs-ai-starter) | Фуллстек Next.js 15 AI-чат с Live Canvas для интерактивных артефактов и Model Arena (Duel) | `pnpm dev` |
-| [**`aiogram-ai-starter`**](https://github.com/normahubcc/aiogram-ai-starter) | Продакшен-стартер Telegram-бота (aiogram 3, транскрипция голосовых и кружочков, Stars) | `python -m bot.main` |
-| [**`install_scripts`**](https://github.com/normahubcc/install_scripts) | Скрипты быстрой настройки Claude Code, Codex, OpenCode и экспресс-диагностики `check_normahub` | `bash check_normahub.sh` |
+| Репозиторий | Назначение | Статус |
+| --- | --- | --- |
+| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент для 1С:Предприятие 8 (`BSL`) в VS Code и Cursor (`normahub.1c-bsl-ai-copilot`) | Pre-release |
+| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для автоматического AI-ревью Pull Request (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
+| [**`awesome-mcp-servers`**](https://github.com/normahubcc/awesome-mcp-servers) | Подборка и трекинг экосистемы MCP-серверов для разработчиков | Active |
+| [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | High-Load AI Gateway на FastAPI с SQLite RAG и семантическим кэшем | Archived |
 
----
+## Архитектура подключения
 
-### Подключение
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/architecture-dark.png" />
+    <img src="./docs/assets/architecture-light.png" alt="Архитектура подключения инструментов NormaHub" width="100%" />
+  </picture>
+</div>
 
-Эндпоинт полностью совместим с протоколом OpenAI. Подходит для Cursor, Continue, Roo-Code, Open WebUI и любых OpenAI-клиентов:
+## Быстрый старт за 30 секунд
 
-- **Base URL:** `https://api.normahub.cc/v1`
-- **API Key:** `nr_hub_...` (выпускается в [личном кабинете](https://normahub.cc))
+Унифицированный установщик настраивает `Claude Code`, `Codex CLI`, `OpenCode`, `Continue`, `Roo Code`, `Cline` и `Cursor` с проверкой прав `0600` и без запуска без подтверждения:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/normahubcc/install_scripts/master/install.sh -o install.sh
+sh install.sh --tool claude --dry-run
+```
+
+> [!TIP]
+> Не храните ключ API в открытом виде в коде или репозитории. Выпустите ключ в [личном кабинете](https://normahub.cc/dashboard) и передавайте его через переменную среды `NORMAHUB_API_KEY`.
+
+**Python (`openai` SDK, без VPN):**
 
 ```python
+import os
 from openai import OpenAI
 
 client = OpenAI(
     base_url="https://api.normahub.cc/v1",
-    api_key="nr_hub_..."
+    api_key=os.environ["NORMAHUB_API_KEY"],
 )
 
 response = client.chat.completions.create(
-    model="deepseek-v4.1-flash",
-    messages=[{"role": "user", "content": "Привет!"}]
+    model="deepseek-v4.1-flash-1017",
+    messages=[{"role": "user", "content": "Привет!"}],
 )
 print(response.choices[0].message.content)
 ```
 
+<details>
+<summary>TypeScript / Node.js и безопасный cURL</summary>
+
+```ts
+import OpenAI from "openai";
+
+const client = new OpenAI({
+  baseURL: "https://api.normahub.cc/v1",
+  apiKey: process.env.NORMAHUB_API_KEY,
+});
+
+const completion = await client.chat.completions.create({
+  model: "deepseek-v4.1-flash-1017",
+  messages: [{ role: "user", content: "Привет!" }],
+});
+console.log(completion.choices[0]?.message?.content);
+```
+
+```sh
+# Передача токена через stdin, чтобы ключ не попал в ps/argv
+printf 'header = "Authorization: Bearer %s"\n' "$NORMAHUB_API_KEY" | \
+  curl --config - https://api.normahub.cc/v1/models
+```
+
+</details>
+
 ---
 
 <p align="center">
-  <a href="https://normahub.cc">normahub.cc</a> &nbsp;·&nbsp;
-  <a href="https://api.normahub.cc/docs">Документация API</a> &nbsp;·&nbsp;
-  <a href="https://normahub.cc/models">Каталог моделей</a> &nbsp;·&nbsp;
+  <a href="https://normahub.cc">normahub.cc</a> ·
+  <a href="https://normahub.cc/docs">Документация API</a> ·
+  <a href="https://normahub.cc/models">Каталог моделей</a> ·
+  <a href="https://github.com/normahubcc/.github/blob/main/SECURITY.md">Безопасность</a> ·
+  <a href="https://github.com/normahubcc/.github/blob/main/CONTRIBUTING.md">Участие</a> ·
   <a href="mailto:manager@normahub.cc">Поддержка</a>
 </p>
