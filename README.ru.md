@@ -61,7 +61,7 @@
 
 | Репозиторий | Назначение | Статус |
 | --- | --- | --- |
-| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент для 1С:Предприятие 8 (`BSL`) в VS Code и Cursor (`normahub.1c-bsl-ai-copilot`) | Pre-release |
+| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент и `18` локальных MCP-инструментов для 1С:Предприятие 8 (`BSL`, ИТС, СКД, CFE, YAxUnit, ТЖ, DLP) в VS Code, Cursor и Claude (`normahub.1c-copilot`) | Production (`v2.0.0`) |
 | [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для автоматического AI-ревью Pull Request (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
 | [**`awesome-mcp-servers`**](https://github.com/normahubcc/awesome-mcp-servers) | Подборка и трекинг экосистемы MCP-серверов для разработчиков | Active |
 | [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | High-Load AI Gateway на FastAPI с SQLite RAG и семантическим кэшем | Archived |

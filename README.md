@@ -77,7 +77,7 @@ uvx mcpsheriff scan --compliance owasp-mcp
 | [**`normahub-vscode-extension`**](https://github.com/normahubcc/normahub-vscode-extension) | Native VS Code & Cursor Language Model Provider (BYOK) using OS `SecretStorage` | Active |
 | [**`install_scripts`**](https://github.com/normahubcc/install_scripts) | POSIX `sh` & PowerShell installers + read-only doctor (`0600` checks) for 7 AI coding CLIs | Active |
 | [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | Automated PR code review GitHub Action (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
-| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | Deterministic ITS/SKD/CFE auditor & AI copilot for 1C:Enterprise 8 (`BSL`) in VS Code & Cursor | Pre-release |
+| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | 1C:Enterprise 8 (`BSL`, `EDT`, OneScript) AI Copilot & `18` offline MCP tools (`ITS`, `SKD`, `CFE`, `YAxUnit`, `TechLog`, `DLP`) for VS Code, Cursor & Claude | Production (`v2.0.0`) |
 | [**`homebrew-tap`**](https://github.com/normahubcc/homebrew-tap) | Official Homebrew formulae backed by `SHA256SUMS` & SLSA release assets | Active |
 | [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | Reference FastAPI AI gateway template | Archived |
 
