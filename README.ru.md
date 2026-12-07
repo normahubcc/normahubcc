@@ -13,6 +13,8 @@
   <a href="https://normahub.cc"><img src="https://img.shields.io/badge/Сайт-normahub.cc-7B48E8?style=flat-square" alt="Сайт Norma" /></a>
   <a href="https://normahub.cc/docs"><img src="https://img.shields.io/badge/API-Документация-52525B?style=flat-square" alt="Документация API" /></a>
   <a href="https://normahub.cc/models"><img src="https://img.shields.io/badge/Модели-30%2B_LLM-18181B?style=flat-square" alt="Каталог моделей" /></a>
+  <a href="https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor"><img src="https://img.shields.io/badge/Marketplace-mcpsheriff%20v2-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="mcpsheriff Marketplace" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot"><img src="https://vsmarketplacebadges.dev/version-short/normahub.1c-copilot.svg" alt="1C Copilot VS Marketplace" /></a>
   <a href="https://github.com/marketplace/actions/normahub-ai-code-review"><img src="https://img.shields.io/badge/Marketplace-Code_Review-27272A?style=flat-square&logo=github" alt="GitHub Marketplace" /></a>
 </p>
 
@@ -61,8 +63,9 @@
 
 | Репозиторий | Назначение | Статус |
 | --- | --- | --- |
-| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент и `18` локальных MCP-инструментов для 1С:Предприятие 8 (`BSL`, ИТС, СКД, CFE, YAxUnit, ТЖ, DLP) в VS Code, Cursor и Claude (`normahub.1c-copilot`) | Production (`v2.0.0`) |
-| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для автоматического AI-ревью Pull Request (`uses: normahubcc/code-review-action@v1`) | Marketplace v1 |
+| [**`mcpsheriff`**](https://github.com/normahubcc/mcpsheriff) | Zero-LLM сканер безопасности MCP-серверов, IDE-конфигов, AI Skills и Hooks, OAuth 2.1 RFC 9728 (`40` правил) | Production (`v2.0.5` · [Marketplace](https://github.com/marketplace/actions/mcpsheriff-mcp-skills-hooks-security-auditor)) |
+| [**`1c-bsl-ai-copilot`**](https://github.com/normahubcc/1c-bsl-ai-copilot) | AI-ассистент и `18` локальных MCP-инструментов для 1С:Предприятие 8 (`BSL`, ИТС, СКД, CFE, YAxUnit, ТЖ, DLP) — [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=normahub.1c-copilot) · [Open VSX](https://open-vsx.org/extension/normahub/1c-copilot) · [Glama](https://glama.ai/mcp/servers/normahubcc/1c-bsl-ai-copilot) | Production (`v2.0.0`) |
+| [**`code-review-action`**](https://github.com/normahubcc/code-review-action) | GitHub Action для автоматического AI-ревью Pull Request (`uses: normahubcc/code-review-action@v1`) | [Marketplace](https://github.com/marketplace/actions/normahub-ai-code-review) `v1` |
 | [**`awesome-mcp-servers`**](https://github.com/normahubcc/awesome-mcp-servers) | Подборка и трекинг экосистемы MCP-серверов для разработчиков | Active |
 | [**`fastapi-ai-enterprise-starter`**](https://github.com/normahubcc/fastapi-ai-enterprise-starter) | High-Load AI Gateway на FastAPI с SQLite RAG и семантическим кэшем | Archived |
 
